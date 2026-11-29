@@ -72,5 +72,5 @@ A wearable device for measuring vital signs, built as my engineering thesis at W
 ## Author
 
 Kacper Niedźwiecki
-Engineering thesis, Wrocław University of Science and Technology, **[year]**
-GitHub: **[your login]**
+Engineering thesis, Wrocław University of Science and Technology, 2026
+GitHub: Kacperki
